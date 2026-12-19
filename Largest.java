@@ -1,0 +1,16 @@
+// Program: Largest of Two Numbers
+
+class Largest {
+    public static void main(String[] args) {
+
+        int a = 25, b = 40;
+
+        if (a > b) {
+            System.out.println(a + " is largest");
+        } else if (b > a) {
+            System.out.println(b + " is largest");
+        } else {
+            System.out.println("Both numbers are equal");
+        }
+    }
+}
